@@ -1,12 +1,21 @@
 [
   "Percy Jackson and the Olympians",
-  "Tulsa King",
+  {
+    "name": "Tulsa King",
+    "app": "com.amazon.amazonvideo.livingroom"
+  },
   "Marshals",
   "Avatar: The Last Airbender",
-  "Dutton Ranch",
+  {
+    "name": "Dutton Ranch",
+    "app": "com.amazon.amazonvideo.livingroom"
+  },
   "House of the Dragon",
   "Lupin",
-  "MobLand",
+  {
+    "name": "MobLand",
+    "app": "com.amazon.amazonvideo.livingroom"
+  },
   "Reacher",
   "S.W.A.T. Exiles",
   "The Gentlemen",
