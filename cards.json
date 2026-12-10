@@ -1,0 +1,24 @@
+{
+ "cards": [
+  {
+   "title": "Marshals",
+   "value": "New Monday",
+   "subtitle": "S2E9 · Off The Rails · CBS",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610557.jpg"
+  },
+  {
+   "title": "Percy Jackson and the Olympians",
+   "value": "New Friday",
+   "subtitle": "S3E6 · I Wrestle Santa's Evil Twin · Disney+",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628736.jpg",
+   "app": "com.disney.disneyplus"
+  },
+  {
+   "title": "Tulsa King",
+   "value": "New Friday",
+   "subtitle": "S4E8 · Storm Front · Paramount+",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615902.jpg"
+  }
+ ],
+ "updated": "2026-12-10 15:13"
+}

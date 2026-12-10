@@ -1,0 +1,27 @@
+name: Update show cards
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"   # every 4 hours
+  workflow_dispatch:          # the "Run workflow" button
+  push:
+    paths: ["shows.json", "make_cards.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python make_cards.py
+      - name: Save cards.json if it changed
+        run: |
+          git config user.name "show-cards bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards.json
+          git diff --cached --quiet || (git commit -m "Update cards" && git push)
