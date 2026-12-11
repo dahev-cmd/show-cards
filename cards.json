@@ -1,25 +1,25 @@
 {
  "cards": [
   {
-   "title": "Marshals",
-   "value": "New Monday",
-   "subtitle": "S2E9 · Off The Rails · CBS",
-   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610557.jpg"
-  },
-  {
    "title": "Percy Jackson and the Olympians",
-   "value": "New Friday",
-   "subtitle": "S3E6 · I Wrestle Santa's Evil Twin · Disney+",
+   "value": "New today",
+   "subtitle": "S3E8 · The Gods Vote How to Kill Us · Disney+",
    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628736.jpg",
    "app": "com.disney.disneyplus"
   },
   {
    "title": "Tulsa King",
-   "value": "New Friday",
-   "subtitle": "S4E8 · Storm Front · Paramount+",
+   "value": "New today",
+   "subtitle": "S4E9 · Nerved Up · Paramount+",
    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615902.jpg",
    "app": "com.amazon.amazonvideo.livingroom"
+  },
+  {
+   "title": "Marshals",
+   "value": "New Monday",
+   "subtitle": "S2E9 · Off The Rails · CBS",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610557.jpg"
   }
  ],
- "updated": "2026-12-11 09:31"
+ "updated": "2026-12-11 13:35"
 }
