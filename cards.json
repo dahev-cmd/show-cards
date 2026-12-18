@@ -1,16 +1,9 @@
 {
  "cards": [
   {
-   "title": "Percy Jackson and the Olympians",
-   "value": "New Friday",
-   "subtitle": "S3E8 · The Gods Vote How to Kill Us · Disney+",
-   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628736.jpg",
-   "app": "com.disney.disneyplus"
-  },
-  {
    "title": "Tulsa King",
-   "value": "New Friday",
-   "subtitle": "S4E9 · Nerved Up · Paramount+",
+   "value": "New today",
+   "subtitle": "S4E10 · Exit Interview · Paramount+",
    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615902.jpg",
    "app": "com.amazon.amazonvideo.livingroom"
   },
@@ -21,5 +14,5 @@
    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610557.jpg"
   }
  ],
- "updated": "2026-12-18 09:24"
+ "updated": "2026-12-18 13:27"
 }
